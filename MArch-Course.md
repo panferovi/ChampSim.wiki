@@ -1,4 +1,6 @@
-Данная работа проводит сравнительный анализ для предсказателей переходов и политик замещения с использованием трассирующего потактового симулятора `ChampSim`, а так же содержит ответы на вопросы, относящиеся к микроархитектуре современных процессоров. Все измерения проводились на трассах из `SPEC CPU 2017`:
+Данная работа проводит сравнительный анализ для предсказателей переходов и политик замещения с использованием трассирующего потактового симулятора `ChampSim`, а так же содержит ответы на вопросы, относящиеся к микроархитектуре современных процессоров.
+
+Все измерения проводились на трассах из `SPEC CPU 2017`:
 
 * 600.perlbench_s-1273B.champsimtrace.xz
 * 602.gcc_s-1850B.champsimtrace.xz
@@ -22,4 +24,7 @@
 * 657.xz_s-4994B.champsimtrace.xz
 
 [Task 1. Comparison of branch predictors](https://github.com/panferovi/ChampSim/wiki/Comparison-of-branch-predictors)
+
 [Task 2. Comparison of replacement policies](https://github.com/panferovi/ChampSim/wiki/Comparison-of-replacement-policies)
+
+[Task 3. MArch questions](https://github.com/panferovi/ChampSim/wiki/MArch-questions)
